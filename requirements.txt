@@ -1,0 +1,8 @@
+opencv-python==4.8.1.78
+face-recognition==1.3.5
+numpy==1.24.3
+streamlit==1.28.1
+ultralytics==8.0.205
+Pillow==10.0.0
+cmake==3.27.4
+dlib==19.24.2
